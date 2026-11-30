@@ -5,6 +5,6 @@ order: 31
 
 Обращаем внимание пользователей на повышение стоимости подписки с начала нового года.
 
-![](./povyshenie-stoimosti-podpiski.webp){width=373px height=498px}
+![](./povyshenie-stoimosti-podpiski-2.webp){width=633px height=295px}
 
 30\.11.2026
